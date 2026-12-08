@@ -4,9 +4,9 @@
 
 **A dark religious action-RPG metroidvania in HD pixel art — playable demo**
 
-![version](https://img.shields.io/badge/demo-v0.2.0-b8860b) ![platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078d4) ![controller](https://img.shields.io/badge/Xbox%20controller-supported-107c10) ![engine](https://img.shields.io/badge/Godot-4.7%20.NET-478cbf)
+![version](https://img.shields.io/badge/demo-v0.3.0-b8860b) ![platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078d4) ![controller](https://img.shields.io/badge/Xbox%20controller-supported-107c10) ![engine](https://img.shields.io/badge/Godot-4.7%20.NET-478cbf)
 
-### ⬇ [Download the demo for Windows (zip, 83 MB)](https://github.com/CodTanium/MasimousII-demo/releases/latest/download/MasimousII-demo-v0.2.0-windows-x64.zip)
+### ⬇ [Download the demo for Windows (zip, 83 MB)](https://github.com/CodTanium/MasimousII-demo/releases/latest/download/MasimousII-demo-v0.3.0-windows-x64.zip)
 
 Unzip, then double-click **`MasimousII.exe`**.
 
@@ -17,6 +17,13 @@ Unzip, then double-click **`MasimousII.exe`**.
 ## The demo
 
 A nameless pilgrim wakes in **the Overgrown Temple**, a holy place the jungle swallowed long ago. Fight through ghouls, bandits, hounds and cultists, wake **Azrakel, the Pit Demon**, and break out under the moon onto **the Moonlit Ramparts**, where **Vael'gor, the Ash Wyrm** waits.
+
+**New in v0.3.0: three more levels.** Descend into **the Cathedral of the Fallen** (blue stone, red stained glass, the Abbot of the Veil), **the Weeping Forest** (a dead jungle that moves, the Mother of Roots) and **the Kingdom Beneath** (a red sky, a buried city, the Hollow King's Herald, and the throne). Two new powers from altars of the mark: **Dark Pulse** and **Shadow Dash**. New merchants, NPCs, lore and boss talk.
+
+| | |
+|---|---|
+| ![cathedral](screenshots/ch2-altar.png) | ![abbot](screenshots/ch2-abbot.png) |
+| ![forest](screenshots/ch3-cliff.png) | ![herald](screenshots/ch4-herald.png) |
 
 **New in v0.2.0:** the story arrives. Cutscenes with speech bubbles over the characters, a voice from beneath that knows the black mark on your hand, NPCs who talk back, and a **double jump**. Everything plays with an Xbox controller (A = next line, B = skip).
 
