@@ -1,4 +1,4 @@
-MASIMOUS II - demo v0.1.0 (Windows 10/11, 64-bit)
+MASIMOUS II - demo v0.2.0 (Windows 10/11, 64-bit)
 
 START: double-click MasimousII.exe. Keep the folder "data_MasimousII_windows_x86_64" next to it.
 If Windows SmartScreen warns ("unknown publisher"): click "More info", then "Run anyway".
@@ -6,6 +6,7 @@ If Windows SmartScreen warns ("unknown publisher"): click "More info", then "Run
                Keyboard        Xbox controller
 Move           A / D           Left stick / D-pad
 Jump           Space           A
+Double jump    Space again     A again (in the air)
 Attack         J               X
 Dodge          L / Shift       B
 Parry          I               Y
@@ -15,4 +16,5 @@ Talk / rest    W               Up
 Backpack       Tab / B         View
 Pause / menu   Esc             Menu
 
+Cutscenes: Jump / A shows the next line, Dodge / B skips the scene.
 Rest at a shrine to save. Settings (window size, fullscreen, volume, brightness, vibration, keys) are in the menu.
